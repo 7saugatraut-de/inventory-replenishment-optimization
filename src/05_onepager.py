@@ -19,7 +19,7 @@ fig = plt.figure(figsize=(8.5, 11))
 def t(x, y, s, **k): fig.text(x, y, s, color=k.pop("color", INK), va="top", **k)
 
 t(0.07, 0.965, "Inventory Replenishment Optimization", fontsize=19, fontweight="bold")
-t(0.07, 0.932, "Saugat Raut  |  Python, Excel  |  Public data: UCI Online Retail II (UK online gift retailer, 2009 to 2011)",
+t(0.07, 0.932, "Saugat Raut  |  github.com/7saugatraut-de/inventory-replenishment-optimization  |  Python, Excel  |  UCI Online Retail II data",
   fontsize=9.5, color=INK2)
 
 t(0.07, 0.905, "Question", fontsize=11.5, fontweight="bold", color=BLUE)
