@@ -1,0 +1,7 @@
+# raw and cleaned data are not committed (see data/README.md)
+data/*
+!data/README.md
+outputs/
+__pycache__/
+*.pyc
+~$*

@@ -1,0 +1,36 @@
+{
+  "products": 4183,
+  "abc": [
+    {
+      "Class": "A",
+      "Products": 917,
+      "Revenue": 7878615.04,
+      "ProductShare": 0.21922065503227348,
+      "RevenueShare": 0.7997887463766158
+    },
+    {
+      "Class": "B",
+      "Products": 1087,
+      "Revenue": 1479116.89,
+      "ProductShare": 0.2598613435333493,
+      "RevenueShare": 0.15015088783898478
+    },
+    {
+      "Class": "C",
+      "Products": 2179,
+      "Revenue": 493138.16,
+      "ProductShare": 0.5209180014343773,
+      "RevenueShare": 0.05006036578439946
+    }
+  ],
+  "focus_skus": 517,
+  "best_method": "Exp. smoothing a=0.1",
+  "forecast": {
+    "train_WAPE": 0.6588644388082724,
+    "test_WAPE": 0.6823519398921126
+  },
+  "naive_test_wape": 0.794693860666566,
+  "lead_time_weeks": 2,
+  "train_weeks": 56,
+  "test_weeks": 48
+}
